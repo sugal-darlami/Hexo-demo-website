@@ -1,7 +1,8 @@
 ---
-title: Hello World
+title: About me
 ---
-Welcome to [Hexo](https://hexo.io/)! This is your very first post. Check [documentation](https://hexo.io/docs/) for more info. If you get any problems when using Hexo, you can find the answer in [troubleshooting](https://hexo.io/docs/troubleshooting.html) or you can ask me on [GitHub](https://github.com/hexojs/hexo/issues).
+Welcome to [Hexo](https://hexo.io/)! This is your Sugal Darlami first post. 
+I am Sugal Darlami, a Computer Science and IT student at the University of Sunderland with a focus on UI/UX, graphic design, video editing, and web development. This site demonstrates automated Hexo builds and continuous deployment on Netlify for CET252 Portfolio Task A4.Check [documentation](https://hexo.io/docs/) for more info. If you get any problems when using Hexo, you can find the answer in [troubleshooting](https://hexo.io/docs/troubleshooting.html) or you can ask me on [GitHub](https://github.com/hexojs/hexo/issues).
 
 ## Quick Start
 

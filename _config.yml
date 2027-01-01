@@ -3,11 +3,11 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ''
-description: ''
+title: Sugal Darlami — CET252 Portfolio A4
+subtitle: Computer Science & Design Notes
+description: Hexo static site built with continuous deployment to Netlify
 keywords:
-author: John Doe
+author: Sugal Darlami
 language: en
 timezone: ''
 
